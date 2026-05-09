@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { ExternalLink } from 'lucide-react'
 import { Reveal } from '@/components/UI/Reveal'
 import { PROJECTS } from '@/data'

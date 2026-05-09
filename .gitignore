@@ -1,0 +1,9 @@
+node_modules/
+antigravity/node_modules/
+dist/
+antigravity/dist/
+.env*
+*.log
+.DS_Store
+.vscode/
+.idea/

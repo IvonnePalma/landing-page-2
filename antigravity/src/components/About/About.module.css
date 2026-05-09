@@ -1,0 +1,12 @@
+.section { padding: 140px 2rem; max-width: 1100px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+.label { font-family: 'Space Mono', monospace; font-size: 0.75rem; color: #6ee7f7; letter-spacing: 0.15em; margin-bottom: 1rem; }
+.h2 { font-family: 'Orbitron', monospace; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: #e2f8fc; line-height: 1.2; margin-bottom: 1.5rem; }
+.accent { color: #6ee7f7; }
+.p { color: rgba(226,248,252,0.55); line-height: 1.85; font-size: 0.97rem; margin-bottom: 1rem; }
+.statsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.statCard { border: 1px solid rgba(110,231,247,0.1); border-radius: 16px; padding: 2rem; background: rgba(110,231,247,0.02); transition: border-color 0.3s; }
+.statCard:hover { border-color: rgba(110,231,247,0.3); }
+.statValue { font-family: 'Orbitron', monospace; font-size: 2.5rem; font-weight: 800; color: #6ee7f7; margin-bottom: 0.5rem; }
+.statLabel { font-size: 0.8rem; color: rgba(226,248,252,0.4); letter-spacing: 0.05em; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; gap: 3rem; } }

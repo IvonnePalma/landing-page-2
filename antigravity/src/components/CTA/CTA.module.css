@@ -1,0 +1,12 @@
+.section { padding: 160px 2rem; text-align: center; }
+.label { font-family: 'Space Mono', monospace; font-size: 0.75rem; color: #6ee7f7; letter-spacing: 0.15em; margin-bottom: 1.5rem; }
+.h2 { font-family: 'Orbitron', monospace; font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 900; color: #e2f8fc; line-height: 1.1; margin-bottom: 1.5rem; }
+.accent { background: linear-gradient(135deg, #6ee7f7, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.p { color: rgba(226,248,252,0.45); font-size: 1rem; max-width: 480px; margin: 0 auto 3rem; line-height: 1.75; font-family: 'Space Mono', monospace; }
+.btnGroup { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3.5rem; }
+
+.socials { display: flex; gap: 2.5rem; justify-content: center; flex-wrap: wrap; }
+.socialIcon { display: flex; align-items: center; gap: 0.75rem; color: rgba(110,231,247,0.7); text-decoration: none; font-family: 'Space Mono', monospace; font-size: 0.9rem; transition: all 0.3s ease; }
+.socialIcon:hover { color: #6ee7f7; transform: translateY(-3px); }
+.socialIcon span { border-bottom: 1px solid transparent; }
+.socialIcon:hover span { border-bottom-color: #6ee7f7; }

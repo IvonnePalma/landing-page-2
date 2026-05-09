@@ -1,0 +1,9 @@
+.section { padding: 120px 2rem; background: rgba(110,231,247,0.015); border-top: 1px solid rgba(110,231,247,0.06); border-bottom: 1px solid rgba(110,231,247,0.06); }
+.inner { max-width: 1100px; margin: 0 auto; }
+.h2 { font-family: 'Orbitron', monospace; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: #e2f8fc; text-align: center; margin-bottom: 4rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.card { border: 1px solid rgba(110,231,247,0.1); border-radius: 20px; padding: 2.5rem 2rem; background: rgba(5,10,16,0.6); cursor: default; }
+.iconWrap { color: #6ee7f7; margin-bottom: 1.2rem; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid rgba(110,231,247,0.2); border-radius: 10px; }
+.cardTitle { font-family: 'Orbitron', monospace; font-size: 1rem; font-weight: 700; color: #e2f8fc; margin-bottom: 0.8rem; }
+.cardDesc { font-size: 0.87rem; color: rgba(226,248,252,0.45); line-height: 1.75; margin-bottom: 1.5rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }

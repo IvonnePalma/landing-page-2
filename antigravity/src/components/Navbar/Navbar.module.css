@@ -1,0 +1,8 @@
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 0 2rem; height: 72px; display: flex; align-items: center; justify-content: space-between; transition: all 0.4s ease; }
+.navScrolled { border-bottom: 1px solid rgba(110,231,247,0.08); background: rgba(5,10,16,0.88); backdrop-filter: blur(20px); }
+.logo { font-family: 'Orbitron', monospace; font-size: 1.1rem; font-weight: 700; letter-spacing: 0.1em; color: #e2f8fc; cursor: pointer; }
+.logoAccent { color: #6ee7f7; }
+.links { display: flex; gap: 2.5rem; list-style: none; }
+.link { color: rgba(226,248,252,0.55); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.06em; font-family: 'Space Mono', monospace; transition: color 0.2s; }
+.link:hover { color: #6ee7f7; }
+@media (max-width: 768px) { .links { display: none; } }
